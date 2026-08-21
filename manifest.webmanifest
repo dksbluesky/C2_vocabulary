@@ -1,0 +1,14 @@
+{
+  "name": "C2 Advanced Vocabulary Masterclass",
+  "short_name": "C2 Masterclass",
+  "id": "./c2-vocabulary-masterclass-pwa",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#667eea",
+  "background_color": "#f0f4f8",
+  "icons": [
+    { "src": "icons/c2-masterclass-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/c2-masterclass-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
